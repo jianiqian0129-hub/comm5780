@@ -1114,6 +1114,73 @@ a.tool-tag:hover { background: #d9edc8; }
   font-size: 13px;
   line-height: 1.6;
 }
+.week-entry + .week-entry {
+  margin-top: 34px;
+}
+.week7-gallery {
+  grid-template-columns: 1fr;
+}
+.week7-gallery figure:first-child {
+  grid-column: auto;
+}
+.week7-gallery figure:first-child img {
+  max-height: 540px;
+}
+.week7-gallery figure:nth-child(2) {
+  width: min(100%, 760px);
+  margin: 0 auto;
+}
+.week7-gallery figure:nth-child(2) img {
+  max-height: 500px;
+}
+.week-reading-connection {
+  margin-top: 26px;
+  padding-top: 26px;
+  border-top: 1px solid #d8ceb9;
+}
+.week-reading-connection h4 {
+  margin: 10px 0 12px;
+  font: bold 22px/1.2 Georgia, serif;
+}
+.week-reading-connection > p:not(.reflection-section-label) {
+  font-size: 15px;
+  line-height: 1.85;
+}
+.week7-reading-list {
+  padding-top: 26px;
+  border-top: 1px solid #d8ceb9;
+}
+.week7-reading-list h4 {
+  margin: 10px 0 15px;
+  font: bold 22px/1.2 Georgia, serif;
+}
+.week7-reading-list ul,
+ul.week-reading-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 18px;
+  list-style: none;
+}
+.week7-reading-list li,
+ul.week-reading-list li {
+  padding: 11px 13px;
+  border-left: 3px solid var(--yellow);
+  background: #f7f0de;
+  font-size: 13px;
+  line-height: 1.65;
+}
+ul.week-reading-list li:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+.week-reading-connection li {
+  margin-top: 16px;
+  list-style: none;
+}
+.week-reading-list a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
 @media (max-width: 700px) {
   .reflection {
     padding: 58px 7% 70px;
@@ -1157,6 +1224,10 @@ a.tool-tag:hover { background: #d9edc8; }
   }
   .assignment-gallery figure:first-child {
     grid-column: auto;
+  }
+  .week7-reading-list ul,
+  ul.week-reading-list {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -2474,7 +2545,7 @@ footer {
 <section class="reflection" id="reflection">
   <div class="reflection-top-note">
     <span>03 / WEEKLY PRACTICE</span>
-    <span>STARTING WITH WEEK 02 ✳</span>
+    <span>WEEKS 02, 03, 07 &amp; 10 ✳</span>
   </div>
 
   <div class="reflection-heading">
@@ -2505,6 +2576,15 @@ footer {
         <p>Building my site and setting up a remote repository took some trial and error. <code class="tool-tag">Git</code> and <code class="tool-tag">GitHub</code> were new to me, so <code class="tool-tag">branches</code>, <code class="tool-tag">commits</code> and file paths took time to understand. I also spent a while adjusting the <code class="tool-tag">CSS</code> and responsive layout so the page would work well on different screens. Each small fix helped me feel more confident about how a website is put together and published.</p>
       </section>
     </div>
+
+    <section class="week-reading-connection" aria-labelledby="week2-reading">
+      <p class="reflection-section-label">03 / READING CONNECTION</p>
+      <h4 id="week2-reading">Code shapes the web we use</h4>
+      <p>Kitchin and Dodge (2011) argue that software helps produce how everyday spaces work. I connect this idea to building my own page: HTML gave its content structure, while CSS shaped how it appeared across screens. Writing and adjusting the code helped me see a website as something made through decisions about structure and presentation, rather than a finished screen supplied by a platform.</p>
+      <ul class="week-reading-list">
+        <li>Kitchin, R. and Dodge, M. 2011. <a href="https://mitpress.mit.edu/9780262042482/codespace/" target="_blank" rel="noopener noreferrer"><em>Code/Space: Software and Everyday Life</em></a>. Cambridge, MA: MIT Press.</li>
+      </ul>
+    </section>
   </article>
 
   <article class="week-entry reveal">
@@ -2549,6 +2629,110 @@ footer {
           <img src="iplayer_category.png" alt="A bar chart showing counts of top BBC iPlayer programmes in five categories." loading="lazy">
           <figcaption>How the top programmes are distributed across categories.</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <section class="week-reading-connection" aria-labelledby="week3-reading">
+      <p class="reflection-section-label">03 / READING CONNECTION</p>
+      <h4 id="week3-reading">Scraping collects a partial view</h4>
+      <p>Rogers (2013) describes web-native methods such as crawling as tools that can be repurposed for social and cultural research. Marres and Weltevrede (2013) add that scraping can import the categories and formats already built into online services. This helps me understand why my BBC iPlayer dataset was not a neutral or complete copy of the site: page structure, changing layouts and pop-ups shaped what the tools could collect. Krotov, Johnson and Silva (2020) also point to legal, ethical and privacy questions around web scraping. In future, I would record what the scraper could not reach and check the relevant site rules before collecting or reusing data.</p>
+      <ul class="week-reading-list">
+        <li>Rogers, R. 2013. <a href="https://mitpress.mit.edu/9780262018838/digital-methods/" target="_blank" rel="noopener noreferrer"><em>Digital Methods</em></a>. Cambridge, MA: MIT Press.</li>
+        <li>Marres, N. and Weltevrede, E. 2013. “Scraping the social? Issues in live social research”. <em>Journal of Cultural Economy</em>, 6(3), pp. 313–335. <a href="https://doi.org/10.1080/17530350.2013.772070" target="_blank" rel="noopener noreferrer">https://doi.org/10.1080/17530350.2013.772070</a>.</li>
+        <li>Krotov, V., Johnson, L. and Silva, L. 2020. “Tutorial: Legality and Ethics of Web Scraping”. <em>Communications of the Association for Information Systems</em>, 47, pp. 555–581. <a href="https://doi.org/10.17705/1CAIS.04724" target="_blank" rel="noopener noreferrer">https://doi.org/10.17705/1CAIS.04724</a>.</li>
+      </ul>
+    </section>
+  </article>
+
+  <article class="week-entry reveal">
+    <header class="week-entry-heading">
+      <span class="week-number">WEEK 07</span>
+      <div>
+        <p class="reflection-section-label">DIGITAL PRACTICE JOURNAL</p>
+        <h3>Sumpter's Method</h3>
+      </div>
+    </header>
+
+    <div class="reflection-notes">
+      <section class="reflection-note" aria-labelledby="week7-method">
+        <p class="reflection-section-label">01 / METHODS &amp; PATTERNS</p>
+        <h4 id="week7-method">Turning posts into a matrix</h4>
+        <p>I coded the fifteen most recent Douyin posts from 32 friends using the workshop’s thirteen categories, creating a matrix of 480 posts. Lifestyle was the largest category, with 304 posts (63.3%); Outdoors followed with 66. Seeing the same data in a table and a pie chart made the pattern easy to spot, but the chart only shows how I classified the posts. It is not a portrait of the people behind them.</p>
+      </section>
+
+      <section class="reflection-note" aria-labelledby="week7-reading">
+        <p class="reflection-section-label">02 / READING THE DATA</p>
+        <h4 id="week7-reading">Categories are choices, too</h4>
+        <p>Sumpter (2018) uses principal component analysis to find patterns across social-media traces; my hand coding stopped earlier, with each count depending on how I read a post. Cheney-Lippold (2017) shows how data patterns can become “measurable types” that stand in for people. Drucker (2011) calls data <em>capta</em>: evidence taken and shaped through choices. That idea fits my matrix: cooking, cars and gaming had no labels of their own, so I put them under Lifestyle, while some posts could have fitted more than one category. The 63.3% share therefore reflects both the posts and the boundaries of my codebook.</p>
+      </section>
+
+      <section class="reflection-note" aria-labelledby="week7-limits">
+        <p class="reflection-section-label">03 / LIMITS &amp; NEXT STEPS</p>
+        <h4 id="week7-limits">Posts are not whole lives</h4>
+        <p>Hogan (2010) describes social-media posts as exhibitions of selected artefacts. A feed shows what someone chose to share in a particular setting, not everything they do offline. I should therefore describe the content I coded rather than label a friend as an “outdoors person”. Next time, I would define each category before coding, separate a post’s subject from the practice behind it (such as photography), and note a second possible label when a post is ambiguous.</p>
+      </section>
+    </div>
+
+    <section class="assignment-block" aria-labelledby="week7-evidence">
+      <div class="assignment-heading">
+        <p class="reflection-section-label">AFTER THE WORKSHOP / PORTFOLIO EVIDENCE</p>
+        <h4 id="week7-evidence">My coding matrix and category chart</h4>
+        <p>The table records category counts across 32 anonymised accounts. The pie chart summarises all 480 coded posts.</p>
+      </div>
+      <div class="assignment-gallery week7-gallery">
+        <figure>
+          <img src="week7-douyin-matrix.png" alt="Screenshot of the coding matrix for 32 anonymised friends, showing counts across the post categories." loading="lazy">
+          <figcaption>The category matrix. Blank cells represent posts that were not coded under that category.</figcaption>
+        </figure>
+        <figure>
+          <img src="week7-category-share.png" alt="Pie chart of 480 coded posts: Lifestyle 304 (63.3%), Outdoors 66 (13.8%), Family/Partner 38 (7.9%), Music/Sport/Film 31 (6.5%), and other five categories 41 (8.5%)." loading="lazy">
+          <figcaption>Share of all coded posts. “Other” combines five smaller categories.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="week7-reading-list" aria-labelledby="week7-reading-list-title">
+      <p class="reflection-section-label">SELECTED READINGS</p>
+      <h4 id="week7-reading-list-title">Literature behind this reflection</h4>
+      <ul>
+        <li>Sumpter, D. 2018. “The principal components of friendship”. In <em>Outnumbered: From Facebook and Google to Fake News and Filter-Bubbles</em>. London: Bloomsbury Sigma.</li>
+        <li>Cheney-Lippold, J. 2017. <em>We are data: algorithms and the making of our digital selves</em>. New York: NYU Press.</li>
+        <li>Drucker, J. 2011. “Humanities approaches to graphical display”. <em>Digital Humanities Quarterly</em>, 5(1).</li>
+        <li>Hogan, B. 2010. “The presentation of self in the age of social media: distinguishing performances and exhibitions online”. <em>Bulletin of Science, Technology &amp; Society</em>, 30(6), pp. 377–386.</li>
+      </ul>
+    </section>
+  </article>
+
+  <article class="week-entry reveal">
+    <header class="week-entry-heading">
+      <span class="week-number">WEEK 10</span>
+      <div>
+        <p class="reflection-section-label">DIGITAL PRACTICE JOURNAL · GROUP PROJECT</p>
+        <h3>Small choices, shared habitats</h3>
+      </div>
+    </header>
+
+    <div class="reflection-notes">
+      <section class="reflection-note" aria-labelledby="week10-story">
+        <p class="reflection-section-label">01 / THE INTERACTIVE STORY</p>
+        <h4 id="week10-story">Seeing pollution through a seagull’s world</h4>
+        <p>For the Week 10 workshop, our group used Twine to create an interactive narrative from a seagull’s point of view. The player chooses where the bird searches for food: a fast-food restaurant, the coast, or a rooftop. Across 16 passages, linked choices lead to different encounters with discarded food, plastic waste and polluted water. This more-than-human perspective asks the player to experience the city as a habitat the seagull must navigate, rather than as a human setting in the background.</p>
+      </section>
+
+      <section class="reflection-note" aria-labelledby="week10-purpose">
+        <p class="reflection-section-label">02 / PURPOSE &amp; REFLECTION</p>
+        <h4 id="week10-purpose">From awareness to responsibility</h4>
+        <p>The workshop introduced interactive narrative as a form in which the reader’s route through linked passages helps shape a particular experience of the story. We applied that idea by giving players several routes and making the consequences of their choices visible: the seagull may encounter plastic while scavenging, struggle to find uncontaminated food, or try to protect a younger bird. The branching structure makes the player an active participant, while our group remains responsible for the situations and outcomes we designed. Our message is to reduce waste and pollution, protect habitats, and consider how human behaviour affects wildlife. The stark endings make the danger clear, though they leave little room for recovery or collective solutions. If we developed the game further, we could add a route showing how people or communities prevent waste and help restore a habitat, so the story could point toward action as well as risk.</p>
+      </section>
+    </div>
+
+    <section class="assignment-block" aria-labelledby="week10-game">
+      <div class="assignment-heading">
+        <p class="reflection-section-label">AFTER THE WORKSHOP / PORTFOLIO EVIDENCE</p>
+        <h4 id="week10-game">Play our seagull narrative</h4>
+        <p>Our Twine story contains 16 passages, branching choices, a customised visual style and an embedded image. Play through the routes and consider how each choice changes the seagull’s experience of a polluted environment.</p>
+        <p><strong>Authors:</strong> Jiani Qian and Xinyu Hu</p>
+        <a class="fun-button" href="seagull-interactive-narrative.html" target="_blank" rel="noopener noreferrer">Play the game <span>↗</span></a>
       </div>
     </section>
   </article>
